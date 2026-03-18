@@ -1,0 +1,11 @@
+README
+18 Marzo 2026 pipeline Test 1 , alias test_18_1
+Contiene due zip principali
+1) copyscat-container.zip è lo zip con il Dockerfile e le sue dipendenze, da caricare sul server e poi usare per creare l'immagine direttamente sul server. Così in seguito avvieremo il container direttamente sul server.
+2) test_18_1.zip è lo zip con la pipeline test_18_1 corrispondente a 6 script, di cui alcuni Python e altri R, per svolgere l'analisi multiomics a partire dai dati di ATAC e RNA seq. sc. già presenti sul server.
+
+Note sulla pipeline test_18_1:
+Durante il processo automatizzato che partirà quando si avvia il primo script ci sarà un'interruzione che segnala la necessità di visualizzare manualmente 2 dei file prodotti, al fine di osservare i cluster cellulari ottenuti, a seguito della conerma dell'utente la pipeline riprenderà il suo corso fino al termine di tutte le operazioni.
+
+E' sempre necessario alla fine dell'analisi salvare i risultati sulla propria macchina, ad esempio con il comando seguente:
+scp -r utente@server_remoto:~/analisi_pc9/results/ ./risultati_pc9/
